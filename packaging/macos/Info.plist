@@ -28,6 +28,6 @@
 	<key>LSUIElement</key>
 	<true/>
 	<key>NSHumanReadableCopyright</key>
-	<string>MIT License</string>
+	<string>MIT + NO CLAUDE License (MITNC-1.0)</string>
 </dict>
 </plist>

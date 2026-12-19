@@ -35,7 +35,7 @@ crate = "webpki-roots"
 allow = ["CDLA-Permissive-2.0"]
 
 [licenses.private]
-# Our own crate (MIT) isn't published, so it needs no license check.
+# Our own crate isn't published, so it needs no license check.
 ignore = true
 
 [bans]

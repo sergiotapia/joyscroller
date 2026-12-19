@@ -4,6 +4,10 @@ What each release of Joyscroller changed. The format follows [Keep a Changelog](
 
 ## [Unreleased]
 
+### Changed
+
+- Joyscroller now uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
 ## [0.13.0] - 2026-10-16
 
 ### Added
